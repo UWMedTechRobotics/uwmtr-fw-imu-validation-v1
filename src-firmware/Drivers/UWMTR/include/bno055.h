@@ -1,5 +1,4 @@
-#ifndef _BNO055_
-#define _BNO055_
+#pragma once
 
 #include <stdint.h>
 
@@ -18,6 +17,9 @@ typedef enum {
     BNO055_FAILURE
 } bno055_status_t;
 
+/*
+Attempts to read the IMU's chip ID from it's chip ID register.
+- If successful, returns `BNO055_SUCCESS`.
+- If failure, returns `BNO055_FAILURE`.
+*/
 bno055_status_t bno055_test_connection(const bno055_object_t *bno055_object, uint32_t timeout);
-
-#endif
