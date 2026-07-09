@@ -108,19 +108,30 @@ int main(void)
     /* USER CODE BEGIN 3 */
     bno055_status = bno055_test_connection(&bno055_object, bno055_timeout);
 
-    if (bno055_status == BNO055_SUCCESS)
+    if (bno055_status != BNO055_SUCCESS)
     {
-      const int delay = 100;
+      for (int i = 0; i < 4; i++)
+      {
+        const int delay = 1000;
 
-      for(int i = 0; i < 4; i++) {
         HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
         HAL_Delay(delay);
         HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
         HAL_Delay(delay);
       }
+
+      continue;
     }
 
-    HAL_Delay(100);
+    for (int i = 0; i < 4; i++)
+    {
+      const int delay = 100;
+
+      HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
+      HAL_Delay(delay);
+      HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
+      HAL_Delay(delay);
+    }
   }
   /* USER CODE END 3 */
 }
