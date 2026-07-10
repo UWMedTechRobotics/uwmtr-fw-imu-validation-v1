@@ -71,9 +71,9 @@ void Error_Handler(void);
 #define TCK_GPIO_Port GPIOA
 #define SWO_Pin GPIO_PIN_3
 #define SWO_GPIO_Port GPIOB
-#define IMU_SCL_Pin GPIO_PIN_6
+#define IMU_SCL_Pin GPIO_PIN_8
 #define IMU_SCL_GPIO_Port GPIOB
-#define IMU_SDA_Pin GPIO_PIN_7
+#define IMU_SDA_Pin GPIO_PIN_9
 #define IMU_SDA_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
