@@ -4,8 +4,10 @@
 
 #include "main.h"
 
+#define BNO055_I2C_ADDRESS_ADDR_GND 0x28 << 1
+#define BNO055_I2C_ADDRESS_ADDR_PWR 0x29 << 1
+
 #define BNO055_CHIP_ID_REGISTER 0xA0
-#define BNO055_CHIP_ID 0xA0
 
 typedef struct {
     I2C_HandleTypeDef *i2c_handler;

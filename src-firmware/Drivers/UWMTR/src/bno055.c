@@ -2,6 +2,8 @@
 
 #include "bno055.h"
 
+#define BNO055_CHIP_ID 0xA0
+
 bno055_status_t bno055_test_connection(const bno055_object_t *bno055_object, uint32_t timeout)
 {
     uint8_t chip_id_register[] = {BNO055_CHIP_ID_REGISTER};

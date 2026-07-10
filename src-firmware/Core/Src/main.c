@@ -31,7 +31,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define BNO055_I2C_ADDRESS 0x28 << 1
+
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -94,7 +94,7 @@ int main(void)
   MX_USART2_UART_Init();
   MX_I2C1_Init();
   /* USER CODE BEGIN 2 */
-  const bno055_object_t bno055_object = {.i2c_handler = &hi2c1, .i2c_address = BNO055_I2C_ADDRESS};
+  const bno055_object_t bno055_object = {.i2c_handler = &hi2c1, .i2c_address = BNO055_I2C_ADDRESS_ADDR_GND};
   bno055_status_t bno055_status = BNO055_FAILURE;
   const uint32_t bno055_timeout = 1000;
   /* USER CODE END 2 */
